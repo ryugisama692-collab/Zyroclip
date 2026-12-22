@@ -1,0 +1,11 @@
+name = "zyroclip-api"
+main = "worker.js"
+compatibility_date = "2026-12-23"
+
+[observability]
+enabled = true
+
+# Add a private R2 bucket binding after creating the bucket:
+# [[r2_buckets]]
+# binding = "VIDEO_BUCKET"
+# bucket_name = "zyroclip-private"
